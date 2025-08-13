@@ -1,0 +1,8 @@
+pandas
+pyarrow
+minio
+requests
+snowflake-connector-python
+boto3
+pyiceberg
+pendulum
